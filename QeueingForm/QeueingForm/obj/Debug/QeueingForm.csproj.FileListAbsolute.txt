@@ -1,0 +1,13 @@
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\bin\Debug\QeueingForm.exe.config
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\bin\Debug\QeueingForm.exe
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\bin\Debug\QeueingForm.pdb
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.csproj.AssemblyReference.cache
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.CashierWindowQeueuForm.resources
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.QeueingForm.resources
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.Properties.Resources.resources
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.csproj.GenerateResource.cache
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.csproj.CoreCompileInputs.cache
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.exe
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.pdb
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.exe.config
+C:\Users\testb\OneDrive\Desktop\QeueingForm\QeueingForm\obj\Debug\QeueingForm.NowServingForm.resources
